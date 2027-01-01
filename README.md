@@ -52,6 +52,23 @@
 
 `tree2dir` is a powerful Command Line Interface (CLI) tool designed to simplify the process of creating complex directory structures. It allows users to generate an entire file and folder structure from an ASCII tree representation. This can be incredibly useful for quickly setting up project structures, replicating folder structures, or even for educational purposes.
 
+## Web Application (Browser)
+
+Prefer using `tree2dir` right in the browser with no CLI install? A standalone **React + TypeScript + Vite** web app lives in [`web/`](web/README.md) and deploys directly to **GitHub Pages** via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+
+- Paste ASCII trees, load `.txt` files, import public **GitHub Gists**, or pick a local folder to convert it to ASCII.
+- Validate structures live (duplicates, invalid characters, traversal paths, empty directories, reserved Windows names).
+- Edit interactively (expand/collapse, filter, add, rename, delete, and attach optional starter file contents).
+- Export as a **`.zip` archive**, **Bash / PowerShell / CLI script**, clean **ASCII**, **JSON AST**, or a shareable link.
+
+Run locally:
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
 ## Features
 - **Generate from ASCII Tree:** Create a directory structure from a simple ASCII representation.
 - **File Input:** Support for reading ASCII trees from `.txt` files.
