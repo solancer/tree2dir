@@ -25,5 +25,6 @@ module.exports = {
     testTimeout: 10000,
     clearMocks: true,
     resetMocks: true,
-    restoreMocks: true
+    restoreMocks: true,
+    testPathIgnorePatterns: ['/node_modules/', '/dist/', '/web/']
 }; 
